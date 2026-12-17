@@ -4,427 +4,229 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101d3a">
-<title>GONDIA DISTRICT NSUI</title>
+<meta name="theme-color" content="#101e3b">
+<title>Gondia District NSUI</title>
 
 <style>
-:root{
-  --navy:#101d3a;
-  --navy2:#192c50;
-  --orange:#e58a35;
-  --cream:#f7f5f0;
-  --white:#ffffff;
-  --muted:#aeb9ca;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+*{margin:0;padding:0;box-sizing:border-box}
 body{
-  font-family:Arial,Helvetica,sans-serif;
-  background:var(--cream);
-  color:var(--navy);
-  line-height:1.7;
+font-family:Arial,sans-serif;
+background:#f7f8fb;
+color:#17233d;
+line-height:1.7
 }
 header{
-  background:var(--navy);
-  color:white;
-  padding:18px 7%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:15px;
-  border-bottom:3px solid var(--orange);
+background:#101e3b;
+color:white;
+padding:18px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:12px
 }
-.brand{
-  font-weight:800;
-  letter-spacing:2px;
-  font-size:17px;
-}
-nav{display:flex;gap:20px;flex-wrap:wrap}
-nav a{
-  color:white;
-  text-decoration:none;
-  font-size:13px;
-}
-nav a:hover{color:var(--orange)}
-.language{
-  background:transparent;
-  color:white;
-  border:1px solid #71809a;
-  padding:7px 10px;
-  border-radius:3px;
+.brand{font-size:17px;font-weight:bold;letter-spacing:2px}
+select{
+padding:9px;border-radius:5px;
+border:1px solid #ddd;background:white
 }
 .hero{
-  min-height:570px;
-  background:
-  radial-gradient(circle at 85% 20%,#30446b 0,transparent 35%),
-  linear-gradient(125deg,#101d3a,#192c50);
-  color:white;
-  padding:100px 8%;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  position:relative;
-  overflow:hidden;
+background:linear-gradient(135deg,#101e3b,#1e3762);
+color:white;padding:95px 7% 85px;
+text-align:center
 }
-.hero:after{
-  content:"NSUI";
-  position:absolute;
-  right:-20px;
-  bottom:-65px;
-  font-size:clamp(100px,24vw,280px);
-  font-weight:900;
-  color:rgba(255,255,255,.035);
-  pointer-events:none;
-}
-.eyebrow{
-  color:var(--orange);
-  letter-spacing:4px;
-  font-size:12px;
-  font-weight:bold;
-  margin-bottom:20px;
-}
+.hero small{color:#f2a13b;letter-spacing:4px;font-weight:bold}
 .hero h1{
-  font-size:clamp(42px,8vw,94px);
-  line-height:1.02;
-  letter-spacing:-3px;
-  max-width:1000px;
-  font-weight:900;
+font-size:clamp(38px,8vw,76px);
+line-height:1.08;margin:22px 0;
+letter-spacing:2px
 }
-.hero h1 span{color:var(--orange)}
-.hero p{
-  color:#d5dbe5;
-  max-width:600px;
-  margin-top:25px;
-  font-size:17px;
-}
-.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:35px}
-.btn{
-  display:inline-block;
-  padding:13px 22px;
-  text-decoration:none;
-  font-weight:bold;
-  border:1px solid var(--orange);
-  color:white;
-  border-radius:2px;
-}
-.btn.primary{background:var(--orange);color:#101d3a}
-.btn:hover{opacity:.85}
-.section{
-  padding:85px 8%;
-}
-.section.dark{
-  background:var(--navy);
-  color:white;
-}
-.section-label{
-  color:#c8782c;
-  font-size:12px;
-  letter-spacing:3px;
-  font-weight:bold;
-  margin-bottom:12px;
-}
-.section h2{
-  font-size:clamp(30px,5vw,48px);
-  line-height:1.15;
-  margin-bottom:22px;
-}
-.intro{
-  max-width:760px;
-  color:#596477;
-  font-size:17px;
-}
-.dark .intro{color:#c5cedb}
-.rule{
-  height:2px;
-  width:65px;
-  background:var(--orange);
-  margin:22px 0;
-}
-.cards{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;
-  margin-top:35px;
-}
+.hero p{max-width:650px;margin:auto;color:#e1e7f1;font-size:17px}
+.line{width:75px;height:4px;background:#ed9b32;margin:25px auto}
+section{padding:65px 7%;max-width:1150px;margin:auto}
+h2{font-size:30px;color:#14284a;margin-bottom:20px}
+.sub{color:#647087;margin-bottom:25px}
 .card{
-  padding:27px;
-  border:1px solid #dce0e6;
-  background:white;
-  min-height:175px;
+background:white;padding:28px;border-radius:12px;
+border:1px solid #e6e9ef;
+box-shadow:0 8px 28px rgba(16,30,59,.05);
+margin-top:18px
 }
-.dark .card{
-  background:#192c50;
-  border-color:#344666;
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.tag{color:#d47d18;font-weight:bold;font-size:13px;letter-spacing:2px}
+.leader{border-top:4px solid #e99a32}
+a{color:#bd7116;text-decoration:none;font-weight:bold}
+a:hover{text-decoration:underline}
+.btn{
+display:inline-block;background:#e99a32;color:#14284a;
+padding:12px 22px;border-radius:5px;margin-top:20px
 }
-.card .number{
-  color:var(--orange);
-  font-size:13px;
-  letter-spacing:2px;
-  font-weight:bold;
-}
-.card h3{font-size:21px;margin:13px 0 8px}
-.card p{color:#697487;font-size:14px}
-.dark .card p{color:#c5cedb}
-.leader{
-  border-left:3px solid var(--orange);
-  padding:24px;
-  background:white;
-  max-width:620px;
-  margin-top:28px;
-}
-.leader small{color:#b66a29;letter-spacing:2px;font-weight:bold}
-.leader h3{font-size:27px;margin-top:8px}
-.contact-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
-  gap:16px;
-  margin-top:30px;
-}
-.contact-item{
-  border:1px solid #354767;
-  padding:23px;
-  background:#192c50;
-}
-.contact-item small{color:var(--orange);letter-spacing:1px}
-.contact-item a{
-  display:block;
-  color:white;
-  text-decoration:none;
-  overflow-wrap:anywhere;
-  margin-top:8px;
-}
-.contact-item a:hover{color:var(--orange)}
 footer{
-  background:#0b1428;
-  color:#b6c0d0;
-  padding:27px 8%;
-  font-size:13px;
-  display:flex;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:12px;
+background:#101e3b;color:#dce3ef;
+text-align:center;padding:30px 7%;font-size:14px
 }
 footer strong{color:white}
-@media(max-width:600px){
-  header{padding:16px 5%}
-  nav{gap:12px}
-  .hero{padding:80px 6%;min-height:520px}
-  .section{padding:65px 6%}
-  .hero h1{letter-spacing:-2px}
-}
 </style>
 </head>
 
 <body>
 
 <header>
-  <div class="brand">NSUI <span style="color:#e58a35">GONDIA</span></div>
-  <nav>
-    <a href="#about" data-i="navAbout">परिचय</a>
-    <a href="#priorities" data-i="navPriorities">प्राथमिकताएँ</a>
-    <a href="#leadership" data-i="navLeadership">नेतृत्व</a>
-    <a href="#contact" data-i="navContact">संपर्क</a>
-  </nav>
-  <select class="language" id="language" aria-label="Choose language">
-    <option value="hi">हिन्दी</option>
-    <option value="en">English</option>
-    <option value="mr">मराठी</option>
-  </select>
+<div class="brand">NSUI | GONDIA</div>
+<select id="language" onchange="changeLanguage(this.value)">
+<option value="hi">हिन्दी</option>
+<option value="en">English</option>
+<option value="mr">मराठी</option>
+</select>
 </header>
 
-<main>
-<section class="hero">
-  <div class="eyebrow" data-i="eyebrow">छात्रों की आवाज़ • शिक्षा का अधिकार</div>
-  <h1>GONDIA<br>DISTRICT<br><span>NSUI</span></h1>
-  <p data-i="heroText">छात्रों के अधिकार, शिक्षा में समान अवसर और युवाओं की सक्रिय भागीदारी के लिए एक संगठनात्मक मंच।</p>
-  <div class="hero-buttons">
-    <a href="#about" class="btn primary" data-i="aboutButton">हमारे बारे में</a>
-    <a href="#contact" class="btn" data-i="contactButton">संपर्क करें</a>
-  </div>
+<div class="hero">
+<small id="heroSmall">छात्र शक्ति • राष्ट्र शक्ति</small>
+<h1>GONDIA<br>DISTRICT NSUI</h1>
+<div class="line"></div>
+<p id="heroText">शिक्षा, छात्र अधिकार और लोकतांत्रिक मूल्यों के लिए समर्पित एक छात्र संगठन।</p>
+</div>
+
+<section>
+<div class="tag" id="aboutTag">हमारे बारे में</div>
+<h2 id="aboutTitle">एक मजबूत छात्र आवाज़</h2>
+<p class="sub" id="aboutText">
+NSUI गोंदिया जिला विद्यार्थियों के अधिकार, शिक्षा के अवसर,
+समानता और छात्र हितों से जुड़े मुद्दों पर जागरूकता एवं
+रचनात्मक भागीदारी को बढ़ावा देने के लिए समर्पित है।
+</p>
 </section>
 
-<section class="section" id="about">
-  <div class="section-label" data-i="aboutLabel">01 — परिचय</div>
-  <h2 data-i="aboutTitle">हमारा परिचय</h2>
-  <div class="rule"></div>
-  <p class="intro" data-i="aboutText">NSUI गोंदिया जिला छात्रों और युवाओं से जुड़े मुद्दों, शिक्षा के अवसरों, छात्र अधिकारों और रचनात्मक सामाजिक भागीदारी के लिए समर्पित संगठनात्मक मंच है। हमारा उद्देश्य छात्रों की आवाज़ को जिम्मेदारी और एकजुटता के साथ आगे रखना है।</p>
+<section>
+<div class="tag" id="workTag">हमारी प्राथमिकताएँ</div>
+<h2 id="workTitle">हमारा उद्देश्य</h2>
+<div class="grid">
+<div class="card">
+<h3 id="w1">शिक्षा</h3>
+<p id="w1t">गुणवत्तापूर्ण और सुलभ शिक्षा के प्रति जागरूकता।</p>
+</div>
+<div class="card">
+<h3 id="w2">छात्र अधिकार</h3>
+<p id="w2t">विद्यार्थियों के मुद्दों पर संवाद और रचनात्मक पहल।</p>
+</div>
+<div class="card">
+<h3 id="w3">समान अवसर</h3>
+<p id="w3t">सभी विद्यार्थियों के लिए समान अवसरों का समर्थन।</p>
+</div>
+</div>
 </section>
 
-<section class="section dark" id="priorities">
-  <div class="section-label" data-i="priorityLabel">02 — हमारी प्राथमिकताएँ</div>
-  <h2 data-i="priorityTitle">हम किन मुद्दों पर काम करते हैं</h2>
-  <p class="intro" data-i="priorityIntro">छात्रों की जरूरतों और शिक्षा से जुड़े विषयों को प्राथमिकता देना।</p>
-  <div class="cards">
-    <article class="card">
-      <div class="number">01</div>
-      <h3 data-i="p1Title">छात्र अधिकार</h3>
-      <p data-i="p1Text">छात्रों की समस्याओं और अधिकारों को उचित मंच तक पहुँचाना।</p>
-    </article>
-    <article class="card">
-      <div class="number">02</div>
-      <h3 data-i="p2Title">गुणवत्तापूर्ण शिक्षा</h3>
-      <p data-i="p2Text">समान अवसर और बेहतर शिक्षा व्यवस्था के लिए आवाज़ उठाना।</p>
-    </article>
-    <article class="card">
-      <div class="number">03</div>
-      <h3 data-i="p3Title">युवा भागीदारी</h3>
-      <p data-i="p3Text">युवाओं को सकारात्मक सामाजिक और संगठनात्मक गतिविधियों से जोड़ना।</p>
-    </article>
-    <article class="card">
-      <div class="number">04</div>
-      <h3 data-i="p4Title">सामाजिक जिम्मेदारी</h3>
-      <p data-i="p4Text">समाज और विद्यार्थियों से जुड़े विषयों पर रचनात्मक पहल करना।</p>
-    </article>
-  </div>
+<section>
+<div class="tag" id="leaderTag">नेतृत्व</div>
+<h2 id="leaderTitle">जिला नेतृत्व</h2>
+<div class="card leader">
+<div class="tag" id="presidentLabel">जिला अध्यक्ष</div>
+<h3>अमान रोघातिया (मेमन)</h3>
+<p><a href="mailto:amanroghatiya03@gmail.com">amanroghatiya03@gmail.com</a></p>
+</div>
 </section>
 
-<section class="section" id="activities">
-  <div class="section-label" data-i="activityLabel">03 — गतिविधियाँ</div>
-  <h2 data-i="activityTitle">संगठनात्मक गतिविधियाँ</h2>
-  <div class="rule"></div>
-  <p class="intro" data-i="activityText">छात्र संवाद, जागरूकता कार्यक्रम, शैक्षणिक मुद्दों पर पहल और स्थानीय स्तर पर संगठनात्मक गतिविधियाँ। इस पृष्ठ पर गतिविधियों की जानकारी समय-समय पर साझा की जाएगी।</p>
+<section>
+<div class="tag" id="memberTag">सदस्यता जानकारी</div>
+<h2 id="memberTitle">संगठन से जुड़ने की जानकारी</h2>
+<div class="card">
+<p id="memberText">
+NSUI से जुड़ने की सामान्य जानकारी और संगठन की गतिविधियों के बारे में
+जानने के लिए संगठन के सार्वजनिक संपर्क माध्यम का उपयोग करें।
+किसी भी निजी जानकारी को इस वेबसाइट पर दर्ज न करें।
+</p>
+<a class="btn" href="mailto:rangrejjafarkhan@gmail.com?subject=NSUI%20Information%20Enquiry" id="memberButton">सामान्य जानकारी के लिए ईमेल</a>
+</div>
 </section>
 
-<section class="section dark" id="leadership">
-  <div class="section-label" data-i="leadLabel">04 — नेतृत्व</div>
-  <h2 data-i="leadTitle">जिला नेतृत्व</h2>
-  <div class="leader">
-    <small data-i="presidentRole">जिला अध्यक्ष</small>
-    <h3>अमान रोघातिया (मेमन)</h3>
-    <p style="color:#697487;margin-top:5px">Aman Roghatiya (Memon)</p>
-  </div>
+<section>
+<div class="tag" id="contactTag">संपर्क</div>
+<h2 id="contactTitle">हमसे संपर्क करें</h2>
+<div class="grid">
+<div class="card">
+<h3 id="officeTitle">जिला अध्यक्ष कार्यालय</h3>
+<p><a href="mailto:amanroghatiya03@gmail.com">amanroghatiya03@gmail.com</a></p>
+</div>
+<div class="card">
+<h3 id="orgTitle">संगठन संपर्क</h3>
+<p><a href="mailto:rangrejjafarkhan@gmail.com">rangrejjafarkhan@gmail.com</a></p>
+</div>
+<div class="card">
+<h3>Instagram</h3>
+<p><a href="https://www.instagram.com/nsui__gondia_district?cnvx=czh0eTJ4YjhnbWN1" target="_blank" rel="noopener">NSUI Gondia District</a></p>
+</div>
+</div>
 </section>
-
-<section class="section" id="membership">
-  <div class="section-label" data-i="memberLabel">05 — सदस्यता</div>
-  <h2 data-i="memberTitle">संगठन से जुड़ें</h2>
-  <div class="rule"></div>
-  <p class="intro" data-i="memberText">संगठन से जुड़ने या सदस्यता संबंधी जानकारी प्राप्त करने के लिए नीचे दिए गए संगठन संपर्क ईमेल पर संदेश भेजें।</p>
-  <div class="hero-buttons">
-    <a class="btn primary" href="mailto:rangrejjafarkhan@gmail.com?subject=NSUI%20Membership%20Enquiry" data-i="memberButton">सदस्यता जानकारी के लिए ईमेल करें</a>
-  </div>
-</section>
-
-<section class="section dark" id="contact">
-  <div class="section-label" data-i="contactLabel">06 — संपर्क</div>
-  <h2 data-i="contactTitle">हमसे संपर्क करें</h2>
-  <p class="intro" data-i="contactIntro">गोंदिया जिला NSUI से संपर्क करने के लिए नीचे दिए गए माध्यमों का उपयोग करें।</p>
-  <div class="contact-grid">
-    <div class="contact-item">
-      <small data-i="presidentEmailLabel">जिला अध्यक्ष कार्यालय</small>
-      <a href="mailto:amanroghatiya03@gmail.com">amanroghatiya03@gmail.com</a>
-    </div>
-    <div class="contact-item">
-      <small data-i="orgEmailLabel">संगठन संपर्क</small>
-      <a href="mailto:rangrejjafarkhan@gmail.com">rangrejjafarkhan@gmail.com</a>
-    </div>
-    <div class="contact-item">
-      <small>INSTAGRAM</small>
-      <a href="https://www.instagram.com/nsui__gondia_district?cnvx=czh0eTJ4YjhnbWN1" target="_blank" rel="noopener">NSUI Gondia District ↗</a>
-    </div>
-    <div class="contact-item">
-      <small data-i="locationLabel">स्थान</small>
-      <a href="#contact">Gondia District, Maharashtra, India</a>
-    </div>
-  </div>
-</section>
-</main>
 
 <footer>
-  <strong>GONDIA DISTRICT NSUI</strong>
-  <span data-i="footerText">छात्रों की आवाज़ • गोंदिया, महाराष्ट्र</span>
-  <span>© 2026</span>
+<strong>GONDIA DISTRICT NSUI</strong>
+<p id="footerText">गोंदिया जिला, महाराष्ट्र, भारत</p>
+<p>© 2026 GONDIA DISTRICT NSUI</p>
 </footer>
 
 <script>
-const translations = {
+const translations={
 hi:{
-navAbout:"परिचय",navPriorities:"प्राथमिकताएँ",navLeadership:"नेतृत्व",navContact:"संपर्क",
-eyebrow:"छात्रों की आवाज़ • शिक्षा का अधिकार",
-heroText:"छात्रों के अधिकार, शिक्षा में समान अवसर और युवाओं की सक्रिय भागीदारी के लिए एक संगठनात्मक मंच।",
-aboutButton:"हमारे बारे में",contactButton:"संपर्क करें",
-aboutLabel:"01 — परिचय",aboutTitle:"हमारा परिचय",
-aboutText:"NSUI गोंदिया जिला छात्रों और युवाओं से जुड़े मुद्दों, शिक्षा के अवसरों, छात्र अधिकारों और रचनात्मक सामाजिक भागीदारी के लिए समर्पित संगठनात्मक मंच है। हमारा उद्देश्य छात्रों की आवाज़ को जिम्मेदारी और एकजुटता के साथ आगे रखना है।",
-priorityLabel:"02 — हमारी प्राथमिकताएँ",priorityTitle:"हम किन मुद्दों पर काम करते हैं",
-priorityIntro:"छात्रों की जरूरतों और शिक्षा से जुड़े विषयों को प्राथमिकता देना।",
-p1Title:"छात्र अधिकार",p1Text:"छात्रों की समस्याओं और अधिकारों को उचित मंच तक पहुँचाना।",
-p2Title:"गुणवत्तापूर्ण शिक्षा",p2Text:"समान अवसर और बेहतर शिक्षा व्यवस्था के लिए आवाज़ उठाना।",
-p3Title:"युवा भागीदारी",p3Text:"युवाओं को सकारात्मक सामाजिक और संगठनात्मक गतिविधियों से जोड़ना।",
-p4Title:"सामाजिक जिम्मेदारी",p4Text:"समाज और विद्यार्थियों से जुड़े विषयों पर रचनात्मक पहल करना।",
-activityLabel:"03 — गतिविधियाँ",activityTitle:"संगठनात्मक गतिविधियाँ",
-activityText:"छात्र संवाद, जागरूकता कार्यक्रम, शैक्षणिक मुद्दों पर पहल और स्थानीय स्तर पर संगठनात्मक गतिविधियाँ। इस पृष्ठ पर गतिविधियों की जानकारी समय-समय पर साझा की जाएगी।",
-leadLabel:"04 — नेतृत्व",leadTitle:"जिला नेतृत्व",presidentRole:"जिला अध्यक्ष",
-memberLabel:"05 — सदस्यता",memberTitle:"संगठन से जुड़ें",
-memberText:"संगठन से जुड़ने या सदस्यता संबंधी जानकारी प्राप्त करने के लिए नीचे दिए गए संगठन संपर्क ईमेल पर संदेश भेजें।",
-memberButton:"सदस्यता जानकारी के लिए ईमेल करें",
-contactLabel:"06 — संपर्क",contactTitle:"हमसे संपर्क करें",
-contactIntro:"गोंदिया जिला NSUI से संपर्क करने के लिए नीचे दिए गए माध्यमों का उपयोग करें।",
-presidentEmailLabel:"जिला अध्यक्ष कार्यालय",orgEmailLabel:"संगठन संपर्क",
-locationLabel:"स्थान",footerText:"छात्रों की आवाज़ • गोंदिया, महाराष्ट्र"
+heroSmall:"छात्र शक्ति • राष्ट्र शक्ति",
+heroText:"शिक्षा, छात्र अधिकार और लोकतांत्रिक मूल्यों के लिए समर्पित एक छात्र संगठन।",
+aboutTag:"हमारे बारे में",aboutTitle:"एक मजबूत छात्र आवाज़",
+aboutText:"NSUI गोंदिया जिला विद्यार्थियों के अधिकार, शिक्षा के अवसर, समानता और छात्र हितों से जुड़े मुद्दों पर जागरूकता एवं रचनात्मक भागीदारी को बढ़ावा देने के लिए समर्पित है।",
+workTag:"हमारी प्राथमिकताएँ",workTitle:"हमारा उद्देश्य",
+w1:"शिक्षा",w1t:"गुणवत्तापूर्ण और सुलभ शिक्षा के प्रति जागरूकता।",
+w2:"छात्र अधिकार",w2t:"विद्यार्थियों के मुद्दों पर संवाद और रचनात्मक पहल।",
+w3:"समान अवसर",w3t:"सभी विद्यार्थियों के लिए समान अवसरों का समर्थन।",
+leaderTag:"नेतृत्व",leaderTitle:"जिला नेतृत्व",presidentLabel:"जिला अध्यक्ष",
+memberTag:"सदस्यता जानकारी",memberTitle:"संगठन से जुड़ने की जानकारी",
+memberText:"NSUI से जुड़ने की सामान्य जानकारी और संगठन की गतिविधियों के बारे में जानने के लिए संगठन के सार्वजनिक संपर्क माध्यम का उपयोग करें। किसी भी निजी जानकारी को इस वेबसाइट पर दर्ज न करें।",
+memberButton:"सामान्य जानकारी के लिए ईमेल",
+contactTag:"संपर्क",contactTitle:"हमसे संपर्क करें",
+officeTitle:"जिला अध्यक्ष कार्यालय",orgTitle:"संगठन संपर्क",
+footerText:"गोंदिया जिला, महाराष्ट्र, भारत"
 },
 en:{
-navAbout:"About",navPriorities:"Priorities",navLeadership:"Leadership",navContact:"Contact",
-eyebrow:"STUDENT VOICE • RIGHT TO EDUCATION",
-heroText:"An organizational platform for student rights, equal educational opportunities and active youth participation.",
-aboutButton:"About Us",contactButton:"Contact Us",
-aboutLabel:"01 — INTRODUCTION",aboutTitle:"Who We Are",
-aboutText:"NSUI Gondia District is an organizational platform dedicated to student and youth issues, educational opportunities, student rights and constructive social participation. Our aim is to represent students' voices with responsibility and unity.",
-priorityLabel:"02 — OUR PRIORITIES",priorityTitle:"Issues We Focus On",
-priorityIntro:"Giving priority to student needs and education-related issues.",
-p1Title:"Student Rights",p1Text:"Bringing student concerns and rights to the appropriate platforms.",
-p2Title:"Quality Education",p2Text:"Speaking up for equal opportunities and a better education system.",
-p3Title:"Youth Participation",p3Text:"Connecting young people with positive social and organizational activities.",
-p4Title:"Social Responsibility",p4Text:"Taking constructive initiatives on issues concerning society and students.",
-activityLabel:"03 — ACTIVITIES",activityTitle:"Organizational Activities",
-activityText:"Student dialogue, awareness programmes, initiatives on educational issues and local organizational activities. Updates will be shared on this page from time to time.",
-leadLabel:"04 — LEADERSHIP",leadTitle:"District Leadership",presidentRole:"DISTRICT PRESIDENT",
-memberLabel:"05 — MEMBERSHIP",memberTitle:"Join the Organization",
-memberText:"For information about joining the organization or membership, send a message to the organization contact email below.",
-memberButton:"EMAIL FOR MEMBERSHIP INFORMATION",
-contactLabel:"06 — CONTACT",contactTitle:"Get in Touch",
-contactIntro:"Use the contact details below to reach NSUI Gondia District.",
-presidentEmailLabel:"District President Office",orgEmailLabel:"Organization Contact",
-locationLabel:"LOCATION",footerText:"Student Voice • Gondia, Maharashtra"
+heroSmall:"STUDENT POWER • NATIONAL POWER",
+heroText:"A student organization dedicated to education, student rights and democratic values.",
+aboutTag:"ABOUT US",aboutTitle:"A Strong Student Voice",
+aboutText:"NSUI Gondia District is committed to promoting awareness and constructive participation on student rights, educational opportunities, equality and student welfare.",
+workTag:"OUR PRIORITIES",workTitle:"Our Purpose",
+w1:"Education",w1t:"Awareness for quality and accessible education.",
+w2:"Student Rights",w2t:"Dialogue and constructive initiatives on student issues.",
+w3:"Equal Opportunities",w3t:"Supporting equal opportunities for all students.",
+leaderTag:"LEADERSHIP",leaderTitle:"District Leadership",presidentLabel:"DISTRICT PRESIDENT",
+memberTag:"MEMBERSHIP INFORMATION",memberTitle:"Information About the Organization",
+memberText:"Use the organization's public contact channel to learn general information and activities. Do not submit personal information on this website.",
+memberButton:"Email for General Information",
+contactTag:"CONTACT",contactTitle:"Get in Touch",
+officeTitle:"District President Office",orgTitle:"Organization Contact",
+footerText:"Gondia District, Maharashtra, India"
 },
 mr:{
-navAbout:"परिचय",navPriorities:"प्राधान्यक्रम",navLeadership:"नेतृत्व",navContact:"संपर्क",
-eyebrow:"विद्यार्थ्यांचा आवाज • शिक्षणाचा अधिकार",
-heroText:"विद्यार्थ्यांचे हक्क, शिक्षणातील समान संधी आणि युवकांच्या सक्रिय सहभागासाठी एक संघटनात्मक व्यासपीठ.",
-aboutButton:"आमच्याबद्दल",contactButton:"संपर्क साधा",
-aboutLabel:"01 — परिचय",aboutTitle:"आमचा परिचय",
-aboutText:"NSUI गोंदिया जिल्हा हे विद्यार्थी आणि युवकांचे प्रश्न, शैक्षणिक संधी, विद्यार्थी हक्क आणि विधायक सामाजिक सहभागासाठी समर्पित संघटनात्मक व्यासपीठ आहे. विद्यार्थ्यांचा आवाज जबाबदारीने आणि एकजुटीने पुढे नेणे हा आमचा उद्देश आहे.",
-priorityLabel:"02 — आमचे प्राधान्यक्रम",priorityTitle:"आम्ही कोणत्या विषयांवर काम करतो",
-priorityIntro:"विद्यार्थ्यांच्या गरजा आणि शिक्षणाशी संबंधित विषयांना प्राधान्य देणे.",
-p1Title:"विद्यार्थी हक्क",p1Text:"विद्यार्थ्यांच्या समस्या आणि हक्क योग्य व्यासपीठापर्यंत पोहोचवणे.",
-p2Title:"गुणवत्तापूर्ण शिक्षण",p2Text:"समान संधी आणि चांगल्या शिक्षण व्यवस्थेसाठी आवाज उठवणे.",
-p3Title:"युवकांचा सहभाग",p3Text:"युवकांना सकारात्मक सामाजिक आणि संघटनात्मक उपक्रमांशी जोडणे.",
-p4Title:"सामाजिक जबाबदारी",p4Text:"समाज आणि विद्यार्थ्यांशी संबंधित विषयांवर विधायक पुढाकार घेणे.",
-activityLabel:"03 — उपक्रम",activityTitle:"संघटनात्मक उपक्रम",
-activityText:"विद्यार्थी संवाद, जनजागृती कार्यक्रम, शैक्षणिक विषयांवरील उपक्रम आणि स्थानिक संघटनात्मक कामे. या पृष्ठावर वेळोवेळी माहिती दिली जाईल.",
-leadLabel:"04 — नेतृत्व",leadTitle:"जिल्हा नेतृत्व",presidentRole:"जिल्हाध्यक्ष",
-memberLabel:"05 — सदस्यत्व",memberTitle:"संघटनेशी जोडले जा",
-memberText:"संघटनेत सहभागी होण्यासाठी किंवा सदस्यत्वाची माहिती मिळवण्यासाठी खालील संघटन संपर्क ईमेलवर संदेश पाठवा.",
-memberButton:"सदस्यत्व माहितीसाठी ईमेल करा",
-contactLabel:"06 — संपर्क",contactTitle:"आमच्याशी संपर्क साधा",
-contactIntro:"NSUI गोंदिया जिल्ह्याशी संपर्क साधण्यासाठी खालील माहिती वापरा.",
-presidentEmailLabel:"जिल्हाध्यक्ष कार्यालय",orgEmailLabel:"संघटन संपर्क",
-locationLabel:"ठिकाण",footerText:"विद्यार्थ्यांचा आवाज • गोंदिया, महाराष्ट्र"
+heroSmall:"विद्यार्थी शक्ती • राष्ट्र शक्ती",
+heroText:"शिक्षण, विद्यार्थी हक्क आणि लोकशाही मूल्यांसाठी समर्पित विद्यार्थी संघटना.",
+aboutTag:"आमच्याबद्दल",aboutTitle:"विद्यार्थ्यांचा मजबूत आवाज",
+aboutText:"NSUI गोंदिया जिल्हा विद्यार्थी हक्क, शैक्षणिक संधी, समानता आणि विद्यार्थी हिताच्या विषयांवर जागरूकता व विधायक सहभाग वाढवण्यासाठी समर्पित आहे.",
+workTag:"आमची प्राधान्ये",workTitle:"आमचे उद्दिष्ट",
+w1:"शिक्षण",w1t:"दर्जेदार आणि सुलभ शिक्षणाबद्दल जागरूकता.",
+w2:"विद्यार्थी हक्क",w2t:"विद्यार्थ्यांच्या प्रश्नांवर संवाद आणि विधायक उपक्रम.",
+w3:"समान संधी",w3t:"सर्व विद्यार्थ्यांसाठी समान संधींचे समर्थन.",
+leaderTag:"नेतृत्व",leaderTitle:"जिल्हा नेतृत्व",presidentLabel:"जिल्हाध्यक्ष",
+memberTag:"सदस्यत्व माहिती",memberTitle:"संघटनेची माहिती",
+memberText:"NSUI बद्दल सामान्य माहिती आणि उपक्रम जाणून घेण्यासाठी संघटनेच्या सार्वजनिक संपर्क माध्यमाचा वापर करा. या वेबसाइटवर कोणतीही वैयक्तिक माहिती भरू नका.",
+memberButton:"सामान्य माहितीसाठी ईमेल",
+contactTag:"संपर्क",contactTitle:"आमच्याशी संपर्क साधा",
+officeTitle:"जिल्हाध्यक्ष कार्यालय",orgTitle:"संघटना संपर्क",
+footerText:"गोंदिया जिल्हा, महाराष्ट्र, भारत"
 }
 };
-
-function setLanguage(lang){
- const words=translations[lang]||translations.hi;
- document.documentElement.lang=lang;
- document.querySelectorAll("[data-i]").forEach(el=>{
-   const key=el.getAttribute("data-i");
-   if(words[key]) el.textContent=words[key];
- });
-}
-document.getElementById("language").addEventListener("change",e=>{
- setLanguage(e.target.value);
+function changeLanguage(lang){
+const t=translations[lang];
+Object.keys(t).forEach(id=>{
+const el=document.getElementById(id);
+if(el)el.textContent=t[id];
 });
-setLanguage("hi");
+document.documentElement.lang=lang;
+}
 </script>
+
 </body>
 </html>
